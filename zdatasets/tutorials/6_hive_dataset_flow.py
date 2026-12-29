@@ -7,9 +7,9 @@ from zdatasets.plugins import HiveDataset, HiveOptions
 
 
 # Can also invoke from CLI:
-#  > python zdatasets/tutorials/6_hive_dataset_flow.py.py run \
-#    --zpids_dataset '{"name": "ZpidsDataset", hive_table="zpids_dataset", \
-#    "partition_by": "region", "mode": "READ_WRITE"}'
+#  > python zdatasets/tutorials/6_hive_dataset_flow.py run \
+#    --zpids_dataset '{"name": "ZpidsDataset", "mode": "READ_WRITE", "options": {"type": "HiveOptions", \
+#    "hive_table_name": "zpids_dataset", "partition_by": "region"}}'
 
 
 class HiveDatasetFlow(FlowSpec):
